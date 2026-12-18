@@ -1,0 +1,28 @@
+# Waveforms and dumps
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vpd
+*.wlf
+*.shm/
+
+# Common simulator work/build directories
+work/
+simv*
+csrc/
+dve_files/
+xsim.dir/
+*.log
+*.jou
+*.pb
+*.str
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
